@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>有限会社三洋商事｜福山市の自動販売機の設置・管理</title>
+<meta name="theme-color" content="#0b4f8a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="有限会社三洋商事｜福山市の自動販売機の設置・管理">
+<meta name="description" content="広島県福山市の有限会社三洋商事。自動販売機の設置から商品の補充、代金の回収、故障の受付までおまかせください。">
+<script>document.documentElement.className+=' js';</script>
+<style>
+:root{--ao:#0b4f8a;--ao2:#e8f2fb;--ao3:#083a66;--daidai:#b85500;--daidai2:#e8710a;--moji:#1f2933;--usui:#5b6773}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Yu Gothic Medium","游ゴシック Medium","游ゴシック","Yu Gothic",Meiryo,sans-serif;color:var(--moji);line-height:1.8;font-size:17px}
+.haba{max-width:960px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid #dde5ec;background:#fff;position:sticky;top:0;z-index:5}
+header .haba{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-top:10px;padding-bottom:10px}
+.na{font-weight:bold;font-size:1.25rem;color:var(--ao);letter-spacing:.04em}
+.denwa{font-weight:bold;font-size:1.3rem;color:var(--moji);text-decoration:none}
+header .denwa{padding:6px 0}
+.uketsuke{display:block;text-align:right;font-size:.8rem;color:var(--usui);line-height:1.4}
+
+/* 最初の画面 */
+.hero{background:linear-gradient(135deg,#e8f2fb 0%,#f6fbff 55%,#fff3e6 100%);padding:56px 0 40px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-90px;top:-90px;width:340px;height:340px;border-radius:50%;background:rgba(11,79,138,.07)}
+.hero .haba{display:flex;align-items:center;gap:32px;position:relative}
+.hero .kata{display:inline-block;background:var(--ao);color:#fff;font-size:.85rem;font-weight:bold;padding:2px 14px;border-radius:99px;margin-bottom:14px;letter-spacing:.06em}
+.hero h1{font-size:2.3rem;line-height:1.4;color:var(--ao3);margin-bottom:16px}
+section[id]{scroll-margin-top:84px}
+body{word-break:auto-phrase;line-break:strict}
+a:focus-visible{outline:3px solid #0b4f8a;outline-offset:3px}
+.hero h1 span{color:#c25a00}
+.hero svg{flex:0 0 230px;width:230px;height:auto;filter:drop-shadow(0 14px 18px rgba(11,79,138,.25))}
+.botan{display:inline-block;background:var(--daidai);color:#fff;text-decoration:none;font-weight:bold;padding:14px 30px;border-radius:99px;margin-top:20px;box-shadow:0 6px 14px rgba(184,85,0,.28);transition:transform .15s}
+.botan:hover{transform:translateY(-2px)}
+.chui{font-size:.85rem;color:var(--usui);margin-top:10px}
+
+/* 数字で見せる */
+.kazu{margin-top:-1px;background:var(--ao);color:#fff}
+.kazu .haba{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.kazu div.ko{text-align:center;padding:22px 10px;border-left:1px solid rgba(255,255,255,.2)}
+.kazu div.ko:first-child{border-left:0}
+.kazu b{display:block;font-size:1.9rem;line-height:1.2;letter-spacing:.02em}
+.kazu b small{font-size:1rem;font-weight:bold}
+.kazu span{font-size:.85rem;opacity:.9}
+
+section{padding:64px 0}
+section:nth-of-type(even){background:#f6f8fa}
+h2{font-size:1.65rem;color:var(--ao);text-align:center;margin-bottom:34px;position:relative;padding-bottom:14px}
+h2::after{content:"";position:absolute;left:50%;bottom:0;width:48px;height:4px;margin-left:-24px;border-radius:2px;background:var(--daidai2)}
+.narabi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}
+.fuda{background:#fff;border:1px solid #dde5ec;border-radius:16px;padding:24px;box-shadow:0 4px 14px rgba(31,41,51,.05);position:relative}
+.fuda h3{font-size:1.12rem;color:var(--ao);margin-bottom:8px}
+.ic{width:52px;height:52px;border-radius:14px;background:var(--ao2);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+ol.nagare{list-style:none;max-width:640px;margin:0 auto;counter-reset:n}
+ol.nagare li{counter-increment:n;position:relative;padding:0 0 24px 60px}
+ol.nagare li:not(:last-child)::after{content:"";position:absolute;left:19px;top:40px;bottom:2px;width:2px;background:#c9d8e6}
+ol.nagare li::before{content:counter(n);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--ao);color:#fff;text-align:center;line-height:40px;font-weight:bold}
+
+/* 費用の札 */
+.zero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;max-width:720px;margin:0 auto 30px}
+.zero div{background:#fff;border:2px solid var(--daidai2);border-radius:16px;text-align:center;padding:16px 8px}
+.zero b{display:block;font-size:2rem;color:var(--daidai);line-height:1.2}
+.zero b small{font-size:1rem}
+.zero span{font-size:.92rem}
+.zero + p{text-align:center;font-size:.85rem;color:var(--usui);margin:-14px 0 26px}
+table{width:100%;max-width:720px;margin:0 auto;border-collapse:separate;border-spacing:0;background:#fff;border-radius:14px;overflow:hidden;border:1px solid #dde5ec}
+th,td{border-bottom:1px solid #dde5ec;padding:13px 16px;text-align:left;vertical-align:top}
+tr:last-child th,tr:last-child td{border-bottom:0}
+th{width:9.5em;background:var(--ao2);font-weight:bold}
+.toiawase{text-align:center}
+.toiawase .denwa{font-size:2.1rem;display:inline-block}
+.toiawase p{margin-bottom:4px}
+.toiawase a{overflow-wrap:anywhere}
+.shita{display:none}
+footer{background:var(--ao3);color:#fff;text-align:center;padding:28px;font-size:.9rem}
+footer a{color:#fff;display:inline-block;padding:10px 12px}
+td a{display:inline-block;padding:6px 0}
+.toiawase .chui a{padding:8px 4px}
+#toiawase{background:var(--ao2)}
+#toiawase .haba{background:#fff;border-radius:20px;padding:36px 20px;box-shadow:0 8px 24px rgba(11,79,138,.12);width:calc(100% - 32px)}
+@media(min-width:1000px){#toiawase .haba{width:100%}}
+.narabi.yon{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+
+/* ふわっと出る（JSが動くときだけ。動きを減らす設定の人には出さない） */
+.js .fuwa{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .fuwa.mieta{opacity:1;transform:none}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.js .fuwa{opacity:1!important;transform:none!important}header{position:static}.shita{display:none!important}section{padding:24px 0}.fuda,table{break-inside:avoid}}
+@media(prefers-reduced-motion:reduce){.js .fuwa{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.botan{transition:none}}
+
+@media(max-width:400px){.na{font-size:1.05rem;letter-spacing:0}header .denwa{font-size:1.15rem}.uketsuke{font-size:.75rem}}
+@media(max-width:640px){
+  .hero{padding:36px 0 28px}
+  .hero .haba{flex-direction:column}
+  .hero h1{font-size:clamp(1.45rem,6.6vw,1.9rem)}
+  .hero svg{flex:0 0 auto;width:170px}
+  .kazu b{font-size:1.4rem}
+  .kazu div.ko{padding:16px 4px}
+  .kazu span{font-size:.75rem}
+  section{padding:48px 0}
+  th,td{display:block;width:100%}
+  th{width:100%;border-bottom:0;padding-top:8px;padding-bottom:8px}
+  footer{padding-bottom:calc(28px + 76px)}
+  .shita{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #dde5ec;padding:8px 12px;z-index:6}
+  .shita a{flex:1;text-align:center;line-height:48px;border-radius:99px;font-weight:bold;text-decoration:none;background:var(--ao);color:#fff}
+  .shita a+a{background:var(--daidai)}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="haba">
+    <div class="na">有限会社三洋商事</div>
+    <div><a class="denwa" href="tel:0849348266">☎ 084-934-8266</a><span class="uketsuke">受付 平日 9:00〜17:00</span></div>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="haba">
+    <div>
+      <span class="kata">1972年創業｜福山市の自動販売機</span>
+      <h1>空いた場所に、<br><span>自動販売機</span>を<br>置きませんか。</h1>
+      <p>広島県福山市の三洋商事が、設置から商品の補充、代金の回収、故障の受付までお引き受けします。会社の休憩室、工場、店先、駐車場の一角など、まずはご相談ください。</p>
+      <a class="botan" href="#toiawase">設置の相談をする</a>
+      <p class="chui">※設置先のご負担は、電気代と、必要な場合の電気工事だけです。</p>
+    </div>
+    <svg viewBox="0 0 220 320" role="img" aria-label="自動販売機の絵">
+      <rect x="20" y="10" width="180" height="290" rx="14" fill="#0b4f8a"/>
+      <rect x="28" y="18" width="164" height="8" rx="4" fill="#e8710a"/>
+      <rect x="36" y="34" width="148" height="156" rx="8" fill="#fff"/>
+      <g fill="#e8710a"><rect x="48" y="44" width="20" height="38" rx="6"/><rect x="80" y="44" width="20" height="38" rx="6"/></g>
+      <g fill="#2f9e6b"><rect x="120" y="44" width="20" height="38" rx="6"/><rect x="152" y="44" width="20" height="38" rx="6"/></g>
+      <g fill="#3b8fd0"><rect x="48" y="96" width="20" height="38" rx="6"/><rect x="80" y="96" width="20" height="38" rx="6"/><rect x="120" y="96" width="20" height="38" rx="6"/></g>
+      <rect x="152" y="96" width="20" height="38" rx="6" fill="#8a5a36"/>
+      <g fill="#c8463d"><rect x="48" y="148" width="20" height="34" rx="6"/><rect x="80" y="148" width="20" height="34" rx="6"/><rect x="120" y="148" width="20" height="34" rx="6"/></g>
+      <rect x="152" y="148" width="20" height="34" rx="6" fill="#f2b705"/>
+      <rect x="140" y="204" width="34" height="46" rx="5" fill="#dbe7f2"/>
+      <rect x="152" y="212" width="10" height="3" fill="#0b4f8a"/>
+      <circle cx="60" cy="226" r="8" fill="#e8710a"/><circle cx="86" cy="226" r="8" fill="#2f9e6b"/>
+      <rect x="44" y="258" width="132" height="26" rx="6" fill="#083a66"/>
+      <rect x="34" y="300" width="30" height="12" fill="#33414f"/><rect x="156" y="300" width="30" height="12" fill="#33414f"/>
+    </svg>
+  </div>
+</div>
+
+<div class="kazu">
+  <div class="haba">
+    <div class="ko"><b>0<small>円</small></b><span>設置・補充<br>修理・撤去</span></div>
+    <div class="ko"><b>無料</b><span>ご相談・下見</span></div>
+    <div class="ko"><b>平日</b><span>9:00〜17:00<br>電話受付</span></div>
+  </div>
+</div>
+
+<section>
+  <div class="haba">
+    <h2>置くと、こんな良いことがあります</h2>
+    <div class="narabi">
+      <div class="fuda fuwa"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0b4f8a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10l-1.2 13a1 1 0 01-1 .9H9.2a1 1 0 01-1-.9L7 7z"/><path d="M6 7h12M13 7l1.5-4"/></svg></div><h3>すぐそこで買える便利さ</h3><p>お店まで行かなくても、休憩のときや仕事の合間に飲み物が手に入ります。</p></div>
+      <div class="fuda fuwa"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0b4f8a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14c1 1.5 2.2 2.2 3.5 2.2s2.5-.7 3.5-2.2"/><path d="M9 10h.01M15 10h.01"/></svg></div><h3>福利厚生に</h3><p>働く方がひと息つける場所ができ、職場の過ごしやすさにつながります。</p></div>
+      <div class="fuda fuwa"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0b4f8a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.5V5a2 2 0 014 0v9.5a4 4 0 11-4 0z"/><path d="M12 9v7"/></svg></div><h3>暑さ・寒さの対策に</h3><p>夏は冷たい飲み物で水分補給、冬は温かい飲み物を。現場や工場で働く方の体調管理に役立ちます。</p></div>
+      <div class="fuda fuwa"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0b4f8a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.5.3 4 2.3 4 5"/></svg></div><h3>来客の方にも</h3><p>お客様や取引先の方の、待ち時間のひと休みにご利用いただけます。</p></div>
+      <div class="fuda fuwa"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0b4f8a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></svg></div><h3>夜も点灯します</h3><p>屋外に置くと、夜の暗い場所が明るくなります。</p></div>
+      <div class="fuda fuwa"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0b4f8a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 13l2 2 4-4"/></svg></div><h3>管理の手間を減らせます</h3><p>商品の仕入れ、補充、代金の回収は当社が行います。商品の在庫や売上金の管理はいりません。</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="haba">
+    <h2>お任せいただけること</h2>
+    <div class="narabi yon">
+      <div class="fuda fuwa"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0b4f8a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3>設置</h3><p>置き場所を見せていただき、機種と中身の品ぞろえをご提案します。他社の自動販売機からの入れ替えも承ります（他社との契約が残っている場合は、先にご確認ください。違約金の有無は、他社との契約によります）。</p></div>
+      <div class="fuda fuwa"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0b4f8a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h11v9H2zM13 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="1.8"/><circle cx="16.5" cy="18" r="1.8"/></svg></div><h3>補充と回収</h3><p>当社の担当が伺い、商品の補充と代金の回収をします。空き缶・ペットボトル用の回収容器を、原則として自動販売機のそばに設置します。家庭ごみの持ち込みなどでお困りのときは、ご相談ください。</p></div>
+      <div class="fuda fuwa"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0b4f8a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div><h3>故障の受付</h3><p>冷えない、お金が戻らないなどのときは、お電話ください（受付は平日9:00〜17:00。年末年始・お盆は休み）。修理の手配や返金の対応をします。</p></div>
+      <div class="fuda fuwa"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0b4f8a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div><h3>飲料の卸売・配達</h3><p>清涼飲料の卸売と配達も承ります。お気軽にご相談ください。</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="haba">
+    <h2>設置までの流れ</h2>
+    <ol class="nagare">
+      <li class="fuwa"><b>ご相談</b><br>お電話・入力フォーム・メールでご連絡ください。</li>
+      <li class="fuwa"><b>下見</b><br>置き場所の広さと電源を確認します。相談・下見は無料です。ご相談だけでも大丈夫です。下見のあとにお断りいただいても、費用はかかりません。</li>
+      <li class="fuwa"><b>ご提案</b><br>機種、品ぞろえなどの条件をお示しします。</li>
+      <li class="fuwa"><b>設置</b><br>内容にご納得いただけたら契約し、日にちを決めて設置します。</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="haba">
+    <h2>費用とご契約について</h2>
+    <div class="zero fuwa">
+      <div><b>0<small>円</small></b><span>設置</span></div>
+      <div><b>0<small>円</small></b><span>補充・代金の回収</span></div>
+      <div><b>0<small>円</small></b><span>修理・移動・撤去</span></div>
+    </div>
+    <p>※電気代と電気工事は、設置先のご負担です。</p>
+    <table>
+      <tr><th>電気代・電気工事</th><td>どちらも設置先のご負担です。目安と、工事が必要かどうかは、下見のときにお伝えします。</td></tr>
+      <tr><th>販売手数料</th><td>要相談</td></tr>
+      <tr><th>契約期間</th><td>1年間です。期間が終わる1か月前までにご連絡がなければ、同じ条件でもう1年続きます（以後も同様）。</td></tr>
+      <tr><th>撤去をご希望のとき</th><td>契約の途中でも、1か月前までにご連絡ください。撤去の費用や違約金はかかりません。日程は、作業の手配が間に合えば対応します。<br>ただし、設置に費用がかかっているため、できるだけ最初の1年はご利用ください。1年を過ぎたあとは、1か月前までのご連絡でいつでも撤去できます。</td></tr>
+      <tr><th>販売本数が少ないとき</th><td>直近3か月の月平均の販売本数が50本以下（1日あたり約1.7本）のときは、事前にご連絡のうえ、当社の判断で撤去することがあります。</td></tr>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="haba">
+    <h2>会社概要</h2>
+    <table>
+      <tr><th>会社名</th><td>有限会社三洋商事</td></tr>
+      <tr><th>代表者</th><td>取締役 上門田 政之</td></tr>
+      <tr><th>創業</th><td>1972年3月</td></tr>
+      <tr><th>所在地</th><td>〒729-0103<br>広島県福山市高西町南135<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%A6%8F%E5%B1%B1%E5%B8%82%E9%AB%98%E8%A5%BF%E7%94%BA%E5%8D%97135" target="_blank" rel="noopener">地図を開く</a></td></tr>
+      <tr><th>電話・FAX</th><td>電話 <a href="tel:0849348266">084-934-8266</a><br>FAX 084-934-8267</td></tr>
+      <tr><th>事業内容</th><td>自動販売機の設置・管理、清涼飲料の卸売・配達</td></tr>
+      <tr><th>対応地域</th><td>広島県：福山市・尾道市・三原市・府中市など<br>岡山県：笠岡市など</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="kojinjoho">
+  <div class="haba">
+    <h2>個人情報の取扱い</h2>
+    <table>
+      <tr><th>事業者</th><td>有限会社三洋商事（代表者 取締役 上門田 政之）<br>広島県福山市高西町南135</td></tr>
+      <tr><th>使う目的</th><td>お問い合わせへの返答と、ご連絡のためにだけ使います。</td></tr>
+      <tr><th>保存のしかた</th><td>入力フォームの内容は、Googleのサービスに1年間保存し、1年たつと自動で消します。法令に基づく場合を除き、ご本人の同意なく、ほかの人に渡しません。</td></tr>
+      <tr><th>ご自分の情報について</th><td>確認・訂正・削除のご希望は、こちらへ。<br>084-934-8266（平日 9:00〜17:00。年末年始・お盆は休み）／jihanki-akikan@sanyo-infocom.com</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="toiawase">
+  <div class="haba toiawase">
+    <h2>お問い合わせ</h2>
+    <p>お電話の受付は平日 9:00〜17:00（土日祝日・年末年始・お盆はお休みです）</p>
+    <p>相談・下見は無料です。ご相談いただいても、契約を急かすことはありません。<br>他社の自動販売機からの入れ替えも承ります。</p>
+    <a class="denwa" href="tel:0849348266">084-934-8266</a>
+    <p><a class="botan" href="https://docs.google.com/forms/d/e/1FAIpQLSdMHY0TAZuXNR7klptSoXYJnEmV2HV1qmJHwr_n3B4mVriAeg/viewform" target="_blank" rel="noopener">入力フォームで相談する</a></p>
+    <p class="chui">送信の前に<a href="#kojinjoho">個人情報の取扱い</a>をご確認ください。（フォームは別の画面で開きます）</p>
+    <p style="margin-top:12px">メール：<a href="mailto:jihanki-akikan@sanyo-infocom.com">jihanki-akikan@sanyo-infocom.com</a></p>
+  </div>
+</section>
+</main>
+
+<nav class="shita"><a href="tel:0849348266">電話する</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSdMHY0TAZuXNR7klptSoXYJnEmV2HV1qmJHwr_n3B4mVriAeg/viewform" target="_blank" rel="noopener">フォームで相談</a></nav>
+
+<footer><a href="#kojinjoho">個人情報の取扱い</a><br>© 有限会社三洋商事</footer>
+
+<script>
+(function () {
+  var 出す = document.querySelectorAll('.fuwa');
+  if (!('IntersectionObserver' in window)) { 出す.forEach(function (e) { e.classList.add('mieta'); }); return; }
+  setTimeout(function () { 出す.forEach(function (e) { e.classList.add('mieta'); }); }, 3000);   // 何かあっても、内容が隠れたままにならない保険
+  var 見張り = new IntersectionObserver(function (items) {
+    items.forEach(function (x) {
+      if (x.isIntersecting) { x.target.classList.add('mieta'); 見張り.unobserve(x.target); }
+    });
+  }, { threshold: 0.12 });
+  出す.forEach(function (e) { 見張り.observe(e); });
+})();
+</script>
+</body>
+</html>
